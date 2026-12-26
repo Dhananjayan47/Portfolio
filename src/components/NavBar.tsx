@@ -54,7 +54,12 @@ const NavBar: React.FC = () => {
           ))}
         </ul>
 
-        <button onClick={()=> setIsOpen((prev)=>!prev)} className="md:hidden text-2xl text-slate-300 hover:text-white focus:outline-none">
+        <button
+          type="button"
+          aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
+          onClick={() => setIsOpen((prev) => !prev)}
+          className="md:hidden text-2xl text-slate-300 hover:text-white focus:outline-none"
+        >
           {isOpen? <AiOutlineClose/> :<AiOutlineMenu/>}
         </button>
       </div>

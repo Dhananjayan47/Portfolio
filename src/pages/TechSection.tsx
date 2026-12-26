@@ -34,7 +34,7 @@ const TechSection: React.FC = () => {
         <div className=" grid grid-cols-2 md:grid-cols-3 gap-4">
             {TECH_STACK.map(({name,Icon})=>(
                <div key={name} className="animate-texts group flex items-center gap-3 p-4 bg-[#161B26] hover:bg-[#1b2438] border border-[#242C3D] rounded-lg">
-            <Icon />
+            <Icon aria-hidden="true" focusable="false" />
             <span className="text-slate-300 font-medium group-hover:text-white transition-all group-hover:scale-105 duration-200">
               {name}
             </span>

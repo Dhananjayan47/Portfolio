@@ -1,0 +1,37 @@
+
+flowchart TD
+    User["Visitor"] --> App["Portfolio Application"]
+
+    subgraph Pages["Portfolio Pages"]
+        Home["Home"]
+        About["About"]
+        Skills["Skills"]
+        Projects["Projects"]
+        Contact["Contact"]
+    end
+
+    App --> Home
+    App --> About
+    App --> Skills
+    App --> Projects
+    App --> Contact
+
+    subgraph Data["Project Data"]
+        ProjectData["Project Details"]
+        SkillData["Skills and Technologies"]
+        SocialData["Social Links"]
+    end
+
+    ProjectData --> Projects
+    SkillData --> Skills
+    SocialData --> Contact
+
+    subgraph Assets["Public Assets"]
+        Images["Images"]
+        Icons["Icons"]
+        Styles["Styles and Fonts"]
+    end
+
+    Assets --> App
+    Contact --> Form["Contact Form"]
+    Form --> Email["Email or Form Service"]

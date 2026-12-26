@@ -1,0 +1,18 @@
+# Dhananjayan
+
+> Portfolio of Dhananjayan, a full-stack developer focused on React, Node.js, PostgreSQL, and real-time web applications.
+
+## About
+
+This portfolio presents Dhananjayan's skills, projects, and contact information. It highlights experience building REST APIs, responsive web applications, relational database architectures, and real-time features.
+
+## Projects
+
+- [Group Music Listening App](https://group-music.vercel.app/): A MERN application for synchronized group music listening and collaborative queue control.
+- [Expense Tracker](https://expense-tracker-mern-steel-mu.vercel.app/): A MERN application for recording and categorizing expenses in a responsive dashboard.
+
+## Contact and profiles
+
+- [GitHub](https://github.com/Dhananjayan47/)
+- [LinkedIn](https://www.linkedin.com/in/dhananjayan-offi)
+- [Resume](/resume/Dhananjayan_resume.pdf)

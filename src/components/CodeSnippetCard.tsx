@@ -1,38 +1,4 @@
-import React from 'react';
-import { Prism as SyntaxHighlighter } from 'react-syntax-highlighter';
-import { tomorrow } from 'react-syntax-highlighter/dist/esm/styles/prism';
-
-interface DeveloperConfig {
-  name: string;
-  role: string;
-  stack: string[];
-  databases: string[];
-  realTime: string;
-  status: string;
-}
-
-const developerConfig: DeveloperConfig = {
-  name: "Dhananjayan",
-  role: "Full-Stack Developer",
-  stack: ["React", "Node.js", "Express"],
-  databases: ["PostgreSQL", "MongoDB"],
-  realTime: "Socket.io",
-  status: "Available for Hire"
-};
-
-const snippetCode: string = `// developer.config.ts
-interface Developer {
-  name: string;
-  role: string;
-  stack: string[];
-  databases: string[];
-  realTime: string;
-  status: string;
-}
-
-const developer: Developer = ${JSON.stringify(developerConfig, null, 4)};`;
-
-export const CodeSnippetCard: React.FC = () => {
+export const CodeSnippetCard = () => {
   return (
     <div className="w-full max-w-sm rounded-xl overflow-hidden bg-slate-900 border border-slate-700/50 shadow-2xl font-mono text-sm">
       {/* Mini Window Bar */}
@@ -47,14 +13,40 @@ export const CodeSnippetCard: React.FC = () => {
 
       {/* Code Area */}
       <div className="p-4 text-xs leading-relaxed">
-        <SyntaxHighlighter
-          language="typescript"
-          style={tomorrow}
-          customStyle={{ margin: 0, padding: 0, backgroundColor: 'transparent' }}
-          codeTagProps={{ style: { whiteSpace: 'pre-wrap', wordBreak: 'break-word' } }}
-        >
-          {snippetCode}
-        </SyntaxHighlighter>
+        <pre className="m-0 whitespace-pre-wrap break-words bg-transparent text-slate-300">
+          <code>
+            <span className="text-slate-500">// developer.config.ts</span>{"\n"}
+            <span className="text-violet-300">interface</span>{" "}
+            <span className="text-sky-300">Developer</span> {"{\n"}
+            {"  "}name: <span className="text-violet-300">string</span>;{"\n"}
+            {"  "}role: <span className="text-violet-300">string</span>;{"\n"}
+            {"  "}stack: <span className="text-violet-300">string</span>[];{"\n"}
+            {"  "}databases: <span className="text-violet-300">string</span>[];{"\n"}
+            {"  "}realTime: <span className="text-violet-300">string</span>;{"\n"}
+            {"  "}status: <span className="text-violet-300">string</span>;{"\n"}
+            {"}\n\n"}
+            <span className="text-violet-300">const</span> developer:{" "}
+            <span className="text-sky-300">Developer</span> = {"{\n"}
+            {"    "}<span className="text-sky-300">"name"</span>:{" "}
+            <span className="text-emerald-300">"Dhananjayan"</span>,{"\n"}
+            {"    "}<span className="text-sky-300">"role"</span>:{" "}
+            <span className="text-emerald-300">"Full-Stack Developer"</span>,{"\n"}
+            {"    "}<span className="text-sky-300">"stack"</span>: [{"\n"}
+            {"        "}<span className="text-emerald-300">"React"</span>,{"\n"}
+            {"        "}<span className="text-emerald-300">"Node.js"</span>,{"\n"}
+            {"        "}<span className="text-emerald-300">"Express"</span>{"\n"}
+            {"    "}],{"\n"}
+            {"    "}<span className="text-sky-300">"databases"</span>: [{"\n"}
+            {"        "}<span className="text-emerald-300">"PostgreSQL"</span>,{"\n"}
+            {"        "}<span className="text-emerald-300">"MongoDB"</span>{"\n"}
+            {"    "}],{"\n"}
+            {"    "}<span className="text-sky-300">"realTime"</span>:{" "}
+            <span className="text-emerald-300">"Socket.io"</span>,{"\n"}
+            {"    "}<span className="text-sky-300">"status"</span>:{" "}
+            <span className="text-emerald-300">"Available for Hire"</span>{"\n"}
+            {"};"}
+          </code>
+        </pre>
       </div>
     </div>
   );

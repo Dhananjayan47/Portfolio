@@ -82,7 +82,7 @@ const HeroPage: React.FC = () => {
           <button onClick={handleScroll('#projects')} className="bg-blue-600 px-4 py-3 rounded-md border border-blue-600 transition duration-300 ease-in-out hover:scale-95 hover:bg-gray-900">
             View Projects
           </button>
-          <button onClick={handleScroll('#contact')} className="bg-green-500 px-4 py-3 rounded-md border border-green-500 transition duration-300 ease-in-out hover:scale-95 hover:bg-gray-900">
+          <button onClick={handleScroll('#contact')} className="bg-green-700 px-4 py-3 rounded-md border border-green-700 transition duration-300 ease-in-out hover:scale-95 hover:bg-gray-900">
             Contact Me
           </button>
         </div>
