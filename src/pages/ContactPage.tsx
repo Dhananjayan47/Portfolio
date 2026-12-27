@@ -39,9 +39,9 @@ const userInfo = [
                 href={item.value}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-2 block break-all text-blue-400 hover:text-blue-300 hover:underline"
+                className="mt-2 block text-blue-400 hover:text-blue-300 hover:underline"
               >
-                {item.value}
+                Visit my {item.key} profile
               </a>
             ) : (
               <p className="mt-2 text-gray-300">{item.value}</p>
